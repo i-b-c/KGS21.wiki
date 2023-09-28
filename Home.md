@@ -1,4 +1,4 @@
-vi ~/.ssh/config
+`vi ~/.ssh/config`
 
 ```
 Host github-KGS21
@@ -8,4 +8,5 @@ Host github-KGS21
     IdentitiesOnly yes
 ```
 
-git remote add mitselek git@github-KGS21:i-b-c/KGS21.git
+`git remote add mitselek git@github-KGS21:i-b-c/KGS21.git`
+`git push mitselek`
